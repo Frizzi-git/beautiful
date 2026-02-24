@@ -1,0 +1,110 @@
+.card1 {
+  max-width: 680px;
+  min-height: 300px;
+  background-color: #6f00ff;
+}
+
+
+.card {
+  display: flex;
+  padding-left: 200px;
+  color: #ffffff;
+  gap: 24px;
+  text-decoration: none;
+
+}
+
+.card-I {
+border-radius: 20px;
+padding: 36px;
+width: 688px;
+min-height: 300px;
+background: linear-gradient(95deg, #8338ec 0%, #9c2ef5 100%);
+}
+
+.card-II {
+border-radius: 20px;
+padding: 36px;
+width: 688px;
+min-height: 300px;
+background: linear-gradient(95deg, #9e2df6 0%, #b923ff 100%);
+}
+
+.card h2{
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 32px;
+letter-spacing: -0.01em;
+color: var(--pure-light);
+}
+
+.card p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+line-height: 160%;
+color: var(--pure-light);
+}
+
+.card-button{
+padding:6px 12px;
+border-radius: 32px;
+border: 2px ;
+font-size: 14px;
+display: flex;
+position: relative;
+top: 30px;
+}
+
+.card-button1{
+border: 1px solid var(--pure-light);
+border-radius: 19px;
+padding: 5px 11px;
+width: 134px;
+height: 33px;
+
+}
+
+.card-button2{
+border: 1px solid var(--pure-light);
+border-radius: 19px;
+padding: 5px 11px;
+width: 124px;
+height: 33px;
+} 
+
+.card-button3{
+ border: 1px solid var(--pure-light);
+border-radius: 19px;
+padding: 5px 11px;
+width: 86px;
+height: 33px;
+}
+
+.card-button4{
+ border: 1px solid var(--pure-light);
+border-radius: 19px;
+padding: 5px 11px;
+width: 120px;
+height: 33px;
+}
+
+.card1 {
+  background-color: #333;
+  border-radius: 8px;
+  padding: 15px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start
+}
+
+.card2 {
+  background-color: #333;
+  border-radius: 8px;
+  padding: 15px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start
+}
