@@ -7,10 +7,10 @@
 
 .card {
   display: flex;
-  padding-left: 200px;
   color: #ffffff;
   gap: 24px;
   text-decoration: none;
+  padding-bottom: 10px;
 
 }
 
@@ -54,15 +54,22 @@ font-size: 14px;
 display: flex;
 position: relative;
 top: 30px;
-}
 
+}
+.card-button a { 
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+line-height: 160%;
+color: var(--pure-light);
+text-decoration: none;
+}
 .card-button1{
 border: 1px solid var(--pure-light);
 border-radius: 19px;
 padding: 5px 11px;
 width: 134px;
 height: 33px;
-
 }
 
 .card-button2{

@@ -1,5 +1,3 @@
-
-
 .header {
   font-size: 50px;
   padding: 10px 10px;
@@ -51,30 +49,15 @@ nav ul li a {
 }
 
 .header__button {
-  font-family: Montserrat;
-  font-weight: 500;
-  font-style: Medium;
   font-size: 14px;
-  line-height: 100%;
-  letter-spacing: -1%;
-  text-transform: uppercase;
-  gap: 24px;
-  border-radius: 15px;
   color: #E9DEFF;
   text-decoration: none;
-  width: 50px;
-  height: 50px;
-    border: 1px solid var(--lavender-mist);
-border-radius: 19px;
-padding: 10px 14px;
-width: 126px;
-height: 37px;
-background: var(--royal-night);
+  border: 1px solid var(--lavender-mist);
+  border-radius: 19px;
+  padding: 10px 14px;
 }
 
 .section {
   max-width: 800px;
   margin: 0 auto;
 }
-
-

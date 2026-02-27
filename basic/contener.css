@@ -1,4 +1,4 @@
- .contener {
+ .contenem {
   background-color: #1E0044;
   border-radius: 25px;
   width: 1400px;
@@ -7,16 +7,16 @@
   color: #FFFF;
   padding: 20px;
   margin: 40px auto;
-  gap: 40px;
+
 }
 
-.contener h5 {
+.contenem h5 {
   font-size: 15px;
   text-align: left;
   display: flex;
 }
 
-.contener h1 {
+.contenem h1 {
   padding: 40px;
   font-size: 70px;
   font-family: var(--font-family);
@@ -27,7 +27,7 @@ letter-spacing: -0.05em;
 color: var(--lavender-mist);
 }
 
-.contener p {
+.contenem  p {
   font-family: var(--font-family);
 font-weight: 400;
 font-size: 24px;
@@ -36,14 +36,14 @@ letter-spacing: -0.04em;
 color: var(--lavender-mist);
 }
 
-.contener-img {
+.contenem-img {
   display: flex;
 }
 
-.contener-img img {
+.contenem-img img {
   padding-left: 1100px;
 }
-.contener span{
+.contenem span{
   font-family: var(--third-family);
 font-style: italic;
 font-weight: 400;
